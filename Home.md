@@ -34,11 +34,11 @@ When you are displaying a grid of posts, WP Tiles looks for an image in several 
 
 ### Text-Only Tiles
 
-If WP Tiles can't find an image (or if `text_only` is enabled), it will display the post without a background image. It will choose the background color randomly from a set of background colors (`colors`) and apply a preset opacity (`background_opacity`). Tip: if you set the opacity to 0, text-only tiles will have a completely transparent background.
+If WP Tiles can't find an image (or if `text_only` is enabled), it will display the post without a background image. It will choose the background color randomly from a set of background colors (`colors`) and apply a preset opacity (`background_opacity`). Tip: if you set the opacity to 0, text-only tiles will have a completely transparent background. 
 
 ## Bylines
 
-We call the content shown on any tile its 'byline' and you have full control over what the byline shows. The byline template (`byline_template` and `byline_template_textonly`) will dynamically be generated using your posts and metadata. See byline templates for more details.
+We call the content shown on any tile its 'byline' and you have full control over what the byline shows. The byline template (`byline_template` and `byline_template_textonly`) will dynamically be generated using your posts and metadata. See byline templates for more details. For more details and options, see the [Bylines][5] page.
 
 ## Advanced Usage
 
@@ -48,3 +48,4 @@ You can also integrate WP Tiles in your theme completely using one of the templa
 [2]: Shortcode
 [3]: Gallery-Shortcode
 [4]: http://wp-tiles.com/ "WP Tiles"
+[5]: Byline-Templates
