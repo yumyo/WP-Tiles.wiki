@@ -45,6 +45,6 @@ We call the content shown on any tile its 'byline' and you have full control ove
 You can also integrate WP Tiles in your theme completely using one of the template tags.
 
 [1]: http://wp-tiles.com/example-pages/designer-homepage/ "Designer Homepage Example"
-[2]: Shortcode.md
+[2]: Shortcode
 [3]: http://wp-tiles.com/docs/gallery-shortcode/ "Gallery Shortcode"
 [4]: http://wp-tiles.com/ "WP Tiles"
